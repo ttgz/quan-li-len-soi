@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnResetForm.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        7wAAAO8B1JFQ0AAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAPvSURBVFhHxVdZ
+        TxRBEOZNf4K+++oTCyqJisbEQOQU5FqOlTMcAiKXXIIogqAhGNbEKA8+4BFDRBFEJC4ggkhEVCKIooAc
+        QSLXckvZNdMD0zM9sAailXxk6f6qqo86eqwAwCLscojZpnMKcNA56a/rnPUma+eAHp2z/zRC/K03CXOE
+        g1yeDR64g3JYu+t3EidGgikCsBDINaIuz6Yc3EGEvX3Qdp2Tfy4xZJYZ/luY0Qba4vlAcAdtHIN2EOUW
+        hbHNoAVt8nypBqxd/HYThQGFAQa2LgGgj8+A+PNFEJNVABFpF+GwbwSXK8MA2lb6Y/6hO9d0bkjKhvrm
+        NpicniF0VpaXl6G14wPkltwEW9dArj7BgPIkVn8Id65x7EcDo6Ha1AwrKyuEurF09faBb2yayg5Fizwm
+        VhdAA06l4GiIhf6hEUJhZXxiEqrqm6C2sQX6fwyrFocnklZYqrIngPgilLUF0FRTRTvuXO58dm4ebtyp
+        AP/TmWBD4kDOPegdBnE5RdA3METZAItLSxCZcYnhUZilFBV3L+a5ivi04ZVgCOXb4BB4RCapOErYHTdA
+        9YuXVAvAPDsHB7xCeVwjmbYSKxynyISm4CmJgkHnGpbAzK+HPW5BYGptF3QXFpeEa+TwptA3uXtSXulg
+        bHYhvO/uFYB3LMn4rwno/PQZvGJSlUY0gVeUmFcMPtrBSGIhwIEsAGu7OBCYkAW/NSJ9aHQM9p8IURvZ
+        DIhvcv+kicgGyytrqEtWorPyWeUtgd5kRbva6iDuEncrl0fPG2VKlsMzMhmCk3O4cwj0jRmALZWZiDl3
+        mboW79+CMqsCZgNmDmaBRhAiprkLQEiplJJfopqzBLfuPRT0URpev+VyCKZVVyDhiD4S0ouMqnFLgJGP
+        lVAuqQXXVDx6BWwQbhbYiLAXKIV/lSQI5Wm4FSguK6cu1VJZZ2L5QhrKCpESmHp5pWWwl1Q23jwPmDHd
+        X78zLRuLGo49I42L4WMh0irFbhGJq0WprbNLiGolRws+p86CeW5O0EUbfnHpPJ5YigmH24zsvcOZXWBt
+        12gqDLCajv4cp1oA96vquDwCsRnhH612bEjMFlqwJCNj45BxxQjHguMYnp3HSYjKzIe7j2uZ6MdgxI3I
+        uRRsO0ZoPUiwKMkXIQnea9ObDmhufwfzCwt0dE0+9nyBQz5c5+oHCWK9J5lTSLzw3rNE8BFyu+LJetfF
+        f5IhNnqUJly4CjXkbThjniV0VgaHR+FBTT24hZ/h6lJoP0olWPIs3+duAM+oFPAnT3NsNnhCPJ4CGz/L
+        JdCT+D8fJhKEmBAD899/mslBU/Tff5wqIVRMLNtC79iqz3Ow+gMmrmu1ip0OJwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnLoadDanhSach.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        7wAAAO8B1JFQ0AAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAPvSURBVFhHxVdZ
+        TxRBEOZNf4K+++oTCyqJisbEQOQU5FqOlTMcAiKXXIIogqAhGNbEKA8+4BFDRBFEJC4ggkhEVCKIooAc
+        QSLXckvZNdMD0zM9sAailXxk6f6qqo86eqwAwCLscojZpnMKcNA56a/rnPUma+eAHp2z/zRC/K03CXOE
+        g1yeDR64g3JYu+t3EidGgikCsBDINaIuz6Yc3EGEvX3Qdp2Tfy4xZJYZ/luY0Qba4vlAcAdtHIN2EOUW
+        hbHNoAVt8nypBqxd/HYThQGFAQa2LgGgj8+A+PNFEJNVABFpF+GwbwSXK8MA2lb6Y/6hO9d0bkjKhvrm
+        NpicniF0VpaXl6G14wPkltwEW9dArj7BgPIkVn8Id65x7EcDo6Ha1AwrKyuEurF09faBb2yayg5Fizwm
+        VhdAA06l4GiIhf6hEUJhZXxiEqrqm6C2sQX6fwyrFocnklZYqrIngPgilLUF0FRTRTvuXO58dm4ebtyp
+        AP/TmWBD4kDOPegdBnE5RdA3METZAItLSxCZcYnhUZilFBV3L+a5ivi04ZVgCOXb4BB4RCapOErYHTdA
+        9YuXVAvAPDsHB7xCeVwjmbYSKxynyISm4CmJgkHnGpbAzK+HPW5BYGptF3QXFpeEa+TwptA3uXtSXulg
+        bHYhvO/uFYB3LMn4rwno/PQZvGJSlUY0gVeUmFcMPtrBSGIhwIEsAGu7OBCYkAW/NSJ9aHQM9p8IURvZ
+        DIhvcv+kicgGyytrqEtWorPyWeUtgd5kRbva6iDuEncrl0fPG2VKlsMzMhmCk3O4cwj0jRmALZWZiDl3
+        mboW79+CMqsCZgNmDmaBRhAiprkLQEiplJJfopqzBLfuPRT0URpev+VyCKZVVyDhiD4S0ouMqnFLgJGP
+        lVAuqQXXVDx6BWwQbhbYiLAXKIV/lSQI5Wm4FSguK6cu1VJZZ2L5QhrKCpESmHp5pWWwl1Q23jwPmDHd
+        X78zLRuLGo49I42L4WMh0irFbhGJq0WprbNLiGolRws+p86CeW5O0EUbfnHpPJ5YigmH24zsvcOZXWBt
+        12gqDLCajv4cp1oA96vquDwCsRnhH612bEjMFlqwJCNj45BxxQjHguMYnp3HSYjKzIe7j2uZ6MdgxI3I
+        uRRsO0ZoPUiwKMkXIQnea9ObDmhufwfzCwt0dE0+9nyBQz5c5+oHCWK9J5lTSLzw3rNE8BFyu+LJetfF
+        f5IhNnqUJly4CjXkbThjniV0VgaHR+FBTT24hZ/h6lJoP0olWPIs3+duAM+oFPAnT3NsNnhCPJ4CGz/L
+        JdCT+D8fJhKEmBAD899/mslBU/Tff5wqIVRMLNtC79iqz3Ow+gMmrmu1ip0OJwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnHome.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        /9j/4AAQSkZJRgABAQEAAAAAAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERET
+        FhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4e
+        Hh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAgACADASIAAhEBAxEB/8QA
+        GQABAAMBAQAAAAAAAAAAAAAABwMEBQEG/8QALhAAAQMDAgUBBwUAAAAAAAAAAQIDBAUGEQAhBxITMUFR
+        CBUiNlJxkUNhc7LC/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAIFBv/EAB8RAAEEAgIDAAAAAAAAAAAAAAEA
+        AgQREiMDUYHB8P/aAAwDAQACEQMRAD8AWOLPGV6HNfoloraLjJKH6gQFgKHdLQOxx9RyPQedC0yoV24Z
+        2JUyoVOU5uErcU4T9h4A/A1LatLjVaeqO/LbaVt02i4Gy8SdwFEEDAGTsonwD4q068aTUK3Ct+myY1Dp
+        ct4IkVSWxlttO5C+kSec9sKeUoAkHlRrD2STk40FzO2Ycnuodfe1LDn123pxEWZUKXKRglKHFNnHg47E
+        H8HTRwm4yvS5rNEu5bXO6QhioABAKj2S6BsM/UMD1HnQnUrypNPrk236lJi12lRHSiPVIjGG3E4yV9IE
+        chzkFTKkgkE8q9WbqpcWlTksR5bbqiD1GQ4HCydsAqAGcg5GQlQ8geWyMcmmwm2Gc2Osdfelyy/mum/z
+        f5VrJ9mK3KBd3EhukV+G3UIXu157ol1SfjTyYOUkHbJ0/cUeEExdVXcdkqDUkr6zkJKw2Q5nPO0rsCe/
+        Kcb9j40TS6le9vzCmTIq9KkpBTkt9FWPQEAZH2OqaDGNPCpgdCNcjSRfgrzftPW3QLR4jOUi34bVPhe7
+        GnuiHVK+NXUycqJO+BrVvP5pqG/6o/onV+JUr3uCYExpFXqskgJBDfWVj0yQcD7nGljhdwgmJqqLjvch
+        2QF9ZuEpYcKl5zzuq7HHflGf3PjQgyTTAjg6aceNpAvwF//Z
+</value>
+  </data>
+  <data name="btnThemNhanVien.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJ
+        TUUH4AgTBwsbxJIEMAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAADzSURBVFhH
+        7ZdNDoIwEIU5gksv5qKw8TDdmy7cehaO4J4mLOAOLOvMFI3oyxhiSk3s4iNkyvBe+HmTViGE1Zz7w951
+        9cV5Mwp0zjV07SdgUePUH3fO1wMRXhh4DfVowKKG840F4jONRT0asKhBQu278IMW9WjAoobrzBUIR2gN
+        9WjAokYxUAwUA0kMxHiVhGtFQMPX00J0yQR7npEga+w9tuNgwdmemoG16ZHyVIMXpIe0Kdt5pILFTTDj
+        DxjI/Qqyf4TZf0M+rGG+CRIvUVwMFAP/YkCCBIhHNtiYxMRE4sQGW7MY2xk3p4wMMJmi327PQ3UDLexw
+        vhl5se8AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnXoaNhanVien.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        /9j/4AAQSkZJRgABAQEAAAAAAAD/2wBDAAMCAgICAgMCAgIDAwMDBAYEBAQEBAgGBgUGCQgKCgkICQkK
+        DA8MCgsOCwkJDRENDg8QEBEQCgwSExIQEw8QEBD/2wBDAQMDAwQDBAgEBAgQCwkLEBAQEBAQEBAQEBAQ
+        EBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBD/wAARCAAgACADAREAAhEBAxEB/8QA
+        FwABAQEBAAAAAAAAAAAAAAAACAAHAv/EACkQAAEDAwIFBAMBAAAAAAAAAAIDBBIFBgcTIgABCCNCFCEy
+        QxEVgmL/xAAaAQADAQEBAQAAAAAAAAAAAAABBgcFAwAC/8QALhEAAAQCBwgCAwEAAAAAAAAAAQIDBAAF
+        BhESFCIxQRMhMkJRYXHwcpKBsdEj/9oADAMBAAIRAxEAPwBd9TXU+1w+2G2LYRbPbrfIa3LktzkhT0Sl
+        FVUfIi8Q/otvyyZlMytcHND/AEKoQekf+zrCgXOrI3xH9wIsg3Ple4zRrOQ65WngvfdD1K3bDbLT0RKK
+        RRIVIEIlEhKMSEuFVyq5VxuOGLzJGskRHYSlNMgl3DVn9vekWPbjyrbyris48rlZaeg5SV9M47Z7SLT0
+        SKKpREi0xEiiJFGIkXHmyrlLG34YE9byRUoITUiZhNuCvP7Q2+mLqea5ebHbNzpN2V1s0NbsbUKgiPyV
+        THxIfJP+h2/FqlszK6wc0Qmm9CT0cOC7XEgbKvIvyH9QIq9kFWv5VqGQq+2/Y8ndRWcQKOxPcmlpykMk
+        x0yESEk5JjISGXCqdzeFbwMXJOQXGVgwaqWO/vWM5dPLmxZcrh7Unil1WzdahLOXKpkI1cRKRKERSJB8
+        kReUiTIvsSU7msYSLpgoMJYpuGS1ZcCxMg96xM3lyZTuVu8pjpS1rZtRQXDZykZENIEi2qiQxJd8sQ+M
+        SUIfrST7YIYiCdkI52HD1xWbGsfP3tGjUPIKtv5SY5BoLc2HNnUUnUBiJGmMRVJSMRkqOoSgpiKclCiI
+        jHjLI52CloIeVaP3+VCwdK26tfP8irePF6JlSpY8rTjnT1GVRWazIRkae4kdOURkY6YpyIRkoMiEZcA7
+        a7q3cYBJ5f5YE0ap2+2v48axm7prcmU7kXprxqpalsWoRJuUFxIhpAkUSFQdpLvlSTjHaShDHtpJ9vXM
+        BEEwTGEkxnDxbaFxrH93eI7ZtbkxVciFPZtVLrte6SFFBBBMhGriJREUxGRIPkSKMdxJkX2JqdwFKm5T
+        FMIG1cM3FRsCxY0WjY+XreUmOPKG4J+TuopNRMRGQCUSVFSMhkkOoKkSIZJlEiHjJK22ql3CHhafXGVC
+        /dJ2K9PH9ht9TvTAll9ELotZRuzupohpd/ajUkhlFJQvEx8T/wBRLb8WmZS4rrHzRC6G00PITXV0FtAc
+        6si/ENQ6wI8g0TKFvKp0HIlHqzAmnsAu2v4Eyjp6hKiMVy0xFPUIiLTERlEeFdyRykFhxwxe5QrJFgvc
+        qMmcR3jVn9dIsd0bJ9eVcUTHlJqz/m79jFo1/IplEh1BWIYoHEiT1BISiRDKJcfLVNytgb8McZ4tJG5S
+        u5qZMohlXn+S69obfTD0vI4gQO6rrUbvLreIaIih7pU1EvkmmXkoXkf8jtkRNMtlhWuPmiGU3poekCgN
+        WoCVAMq8jeQ0DpH/2Q==
+</value>
+  </data>
+  <data name="btnSuaNhanVien.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJ
+        TUUH4AgTBwsH0JNYfwAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAKhSURBVFhH
+        xZc/aBRBFIefKUREELSysFEwUfBP0EoRLKzFxkA6Qbwi7lwuWKiNHipqZx8tbCWNgkgIVtZqq0XAIpqY
+        i7mZvUNioay/Nzu3N7O7uezeTc7iu7t9vzfzvVxmLxeKosg7VGnuJRHeJaHeglWwhOtXJORNuhrtcnrt
+        Cx9QIC9B9h3SyLAG2tb1Fwpa55J+e/GgUBDeM5INCtQjqv06oOv1aIRq7aPIX5j8L4nmeZ3ZGwwCVWXd
+        bM6s4Kccy+0T4aTpWaTK8u5MQz9Y8gZV1XPzuscQalb3BOp2JiyLJV+joHk8rqnHppY7BOqH4zx87QRl
+        yZN3s82HwC9+B+ohWEqKZekl13k92ols0fRkh4jvjlVnUVEc+XTzRCbXcry9HXlqCL47TG3eWViEkvJP
+        NBPuw5r75loPoW9RfS0fOIu3wpL/LCpPskA9NHV+RzbAD7rR2u9s0AtHLuTJTN5DnvQI9czkuAXlZV1L
+        N+XhRY6Diqyhe/CJmdTtpjw8yvnUR7yfk9kXaRx5TZ7K5APKdZ4udLDk633LcVCRbSrXPbnFIcmZbGGI
+        csa9sOVCjtuZzovIcVCR4cBuLWe6L/6DnIkfhLpuNh6qnIkfhHxjNl+h6dao01BEjrOCrLSciR+E+mwE
+        QC7jM/qIrm+znGHJCBb/Bl8he6o3CtQ3Eu1jBeX4tfUnZ4im1g8ayTtd6Awh1B/zvG1yBh+V8oIRzSbF
+        7hDYvHXWXhDnchzZwHKG/05fM7JbTtAdwvk65VPO8ADxt5NAXcmEqSF8yxlI1Mt4Q3U6t8EewrOc4QE+
+        6E1n1CG8C2cwyAS4gxr+eQgndZNzJvzJGR5AJptnCN8njdVQ8HmxF/sAG6sFyHiIj2AOPEGtgueLNNXY
+        k7fIHxH9A+OiezsJdKmgAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <metadata name="colMaDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colTenDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colGioitinh.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colNgaysinh.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colSDT.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colTenTKDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colMatKhauDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colDiachi.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colLoaiDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colMaDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colTenDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colGioitinh.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colNgaysinh.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colSDT.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colTenTKDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colMatKhauDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colDiachi.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colLoaiDG.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+</root>
